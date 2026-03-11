@@ -1,0 +1,14 @@
+﻿{
+  "devices": {
+    "general": [
+      "phone"
+    ]
+  },
+  "development": {
+    "addedSysCaps": [
+      "SystemCapability.Sensors.Sensor",
+      "SystemCapability.Communication.NetStack",
+      "SystemCapability.ArkUI.ArkUI.Full"
+    ]
+  }
+}

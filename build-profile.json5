@@ -1,0 +1,41 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\weiru\\.ohos\\config\\auto_debug_CarsickAPP_com.example.antimotion_30086000803269899.cer",
+          "storePassword": "0000001B03B9F64E4246C0B5B72E59135DF59A99D019D59BF55043F7FC4ECCE45AFB40C1F7CAF575E03B62",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BAFF65774CF8F4024FC89069EBF78672D85C983BA14FE869F1E1ECF4DF6BA7E3521167F97FBCF88",
+          "profile": "C:\\Users\\weiru\\.ohos\\config\\auto_debug_CarsickAPP_com.example.antimotion_30086000803269899.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\weiru\\.ohos\\config\\auto_debug_CarsickAPP_com.example.antimotion_30086000803269899.p12"
+        }
+      }
+    ],
+    "compileSdkVersion": 9,
+    "compatibleSdkVersion": 9,
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
